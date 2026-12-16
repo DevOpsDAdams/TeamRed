@@ -1,2 +1,18 @@
+# macOS
+.DS_Store
 **.DS*
+
+# Sensitive information
+.env
+.env.*
+*.pem
+*.key
+
+# Python
+__pycache__/
+.venv/
+
+# Editor configurations
+.vscode/
+.idea/
 
