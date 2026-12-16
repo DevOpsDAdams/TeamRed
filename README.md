@@ -31,4 +31,4 @@ All research, tools, and techniques documented in this repository are intended f
 
 ---
 
-**Operation 404 — Consistency over intensity. Understanding over memorization. Capability over completion.**
+**Operation 404 : Consistency over intensity. Understanding over memorization. Capability over completion.**
